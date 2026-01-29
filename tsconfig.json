@@ -1,0 +1,36 @@
+{
+	"compilerOptions": {
+		"plugins": [
+			{
+				"transform": "rbxts-transformer-flamework"
+			}
+		],
+		"allowSyntheticDefaultImports": true,
+		"downlevelIteration": true,
+		"jsx": "react",
+		"jsxFactory": "React.createElement",
+		"jsxFragmentFactory": "React.Fragment",
+		"module": "commonjs",
+		"moduleResolution": "Node",
+		"moduleDetection": "force",
+		"noLib": true,
+		"resolveJsonModule": true,
+		"experimentalDecorators": true,
+		"emitDecoratorMetadata": true,
+		"forceConsistentCasingInFileNames": true,
+		"declaration": false,
+		"outDir": "out",
+		"rootDir": "src",
+		"baseUrl": "src",
+		"incremental": true,
+		"tsBuildInfoFile": "out/tsconfig.tsbuildinfo",
+		"strict": true,
+		"noUncheckedIndexedAccess": true,
+		"paths": {
+			"@server/*": ["server/*"],
+			"@client/*": ["client/*"],
+			"@shared/*": ["shared/*"]
+		},
+		"typeRoots": ["node_modules/@rbxts", "node_modules/@flamework"]
+	}
+}

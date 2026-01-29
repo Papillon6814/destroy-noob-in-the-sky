@@ -1,0 +1,30 @@
+{
+	"name": "destroy-noob-in-the-sky",
+	"version": "1.0.0",
+	"description": "Noob Skyfall - A vertical shooting race game for Roblox",
+	"main": "out/init.lua",
+	"scripts": {
+		"build": "rbxtsc",
+		"watch": "rbxtsc -w",
+		"prepublishOnly": "npm run build"
+	},
+	"keywords": [
+		"roblox",
+		"roblox-ts",
+		"flamework"
+	],
+	"author": "",
+	"license": "ISC",
+	"devDependencies": {
+		"@rbxts/compiler-types": "2.2.0-types.0",
+		"@rbxts/types": "^1.0.813",
+		"rbxts-transformer-flamework": "^1.2.4",
+		"roblox-ts": "2.2.0",
+		"typescript": "^5.5.4"
+	},
+	"dependencies": {
+		"@flamework/core": "1.2.4",
+		"@flamework/networking": "1.2.4",
+		"@rbxts/services": "^1.5.5"
+	}
+}

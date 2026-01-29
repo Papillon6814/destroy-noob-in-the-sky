@@ -1,0 +1,17 @@
+{
+	"version": 1,
+	"flameworkVersion": "1.2.4",
+	"identifiers": {
+		"destroy-noob-in-the-sky:out/client/controllers/CameraController@CameraController": "client/controllers/CameraController@CameraController",
+		"destroy-noob-in-the-sky:out/client/controllers/InputController@InputController": "client/controllers/InputController@InputController",
+		"destroy-noob-in-the-sky:out/client/ui/HUDBuilder@HUDBuilder": "client/ui/HUDBuilder@HUDBuilder",
+		"destroy-noob-in-the-sky:out/client/controllers/UIController@UIController": "client/controllers/UIController@UIController",
+		"destroy-noob-in-the-sky:out/server/services/PlayerService@PlayerService": "server/services/PlayerService@PlayerService",
+		"destroy-noob-in-the-sky:out/shared/builders/MapBuilder@MapBuilder": "shared/builders/MapBuilder@MapBuilder",
+		"destroy-noob-in-the-sky:out/server/services/MapService@MapService": "server/services/MapService@MapService",
+		"destroy-noob-in-the-sky:out/server/services/GameService@GameService": "server/services/GameService@GameService",
+		"destroy-noob-in-the-sky:out/client/controllers/ShootEffectController@ShootEffectController": "client/controllers/ShootEffectController@ShootEffectController",
+		"destroy-noob-in-the-sky:out/server/services/ShootingService@ShootingService": "server/services/ShootingService@ShootingService"
+	},
+	"metadata": {}
+}
